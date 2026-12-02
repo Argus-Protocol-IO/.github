@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Argus Protocol: every swap, watched." width="100%">
+  <img src="https://github.com/user-attachments/assets/f762be38-475c-4322-aba1-9747b6a7ce07" alt="Argus Protocol: every swap, watched." width="100%">
 </p>
 
 <p align="center">
